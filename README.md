@@ -56,7 +56,7 @@ runapi typesafe system-one --input-file request.json
 - Product docs: https://runapi.ai/docs/api/typesafe/system-one
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - SDK repository: https://github.com/runapi-ai/typesafe-sdk
-- Jev latest pricing and rate limits: https://runapi.ai/models/jev/jev-latest
+- Jev latest pricing and rate limits: https://runapi.ai/models/jev
 - Browse all RunAPI models and skills: https://runapi.ai/models
 
 ## Agent rules
